@@ -35,11 +35,14 @@ I'm also the Co-Founder & Director of **The Supreme Tech Ltd**, where technology
 - C#
 - PHP
 - SQL
+- Java
+- Python
 
 **Frameworks & Platforms**
 
 - Angular
 - Ionic
+- React
 - Node.js
 - Express.js
 
@@ -54,9 +57,11 @@ I'm also the Co-Founder & Director of **The Supreme Tech Ltd**, where technology
 
 - Git & GitHub
 - Visual Studio Code
-- Linux / Fedora
+- Linux | Fedora | Ubuntu | Kali LinuX
 - XAMPP
 - Power BI
+- Docker
+- Cpanel
 
 ---
 
